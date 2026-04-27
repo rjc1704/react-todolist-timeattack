@@ -1,18 +1,10 @@
-# React + Vite
+# React Todolist 타임어택
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+* src/App.jsx 를 확인하고 제한시간 내에 투두리스트 동작할 수 있게 구현합니다.
 
-Currently, two official plugins are available:
+* 구현할 결과물 예시
+: https://react-todolist-practice-rouge.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* 여력이 되시는 분들은 컴포넌트 분리까지 적용할 것을 적극 권장 드립니다.
+* 화면이 이쁘게 나오지 않아도 괜찮습니다. 기능구현에 초점을 맞춥니다.
+* 스타일은 자유입니다. App.css 에 투두리스트 구현을 위한 모든 css ruleset이 들어있으나, 스타일 적용은 시간이 남는 분들만 하시기 바랍니다.
